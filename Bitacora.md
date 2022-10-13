@@ -4,4 +4,6 @@ Se realizo un encuentro sincrónico para coordinar las tareas que realizaremos c
 -Historias de usuarios.<br>
 -Mapa del sitio.<br>
 
+# SPRINT 1
+Se procedió a reorganizar las tareas para concretar las tareas del sprint, con respecto a las líneas de código del HTML y CSS, además de avanzar con el Backend
 
