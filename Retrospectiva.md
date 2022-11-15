@@ -5,19 +5,19 @@ _Fortalezas_
 - Predisposición en mantener una mejora continua.
 
 _Debilidades_
-• Delegar correctamente las obligaciones a cada integrante del equipo.
-• Asistencia obligatoria a las reuniones de equipo.
+- Delegar correctamente las obligaciones a cada integrante del equipo.
+- Asistencia obligatoria a las reuniones de equipo.
 
 _Mejoras_
-• Creación de la lista priorizada de pendientes. 
-• Mejorar el uso de las herramientas Git y GitHub. 
+- Creación de la lista priorizada de pendientes. 
+- Mejorar el uso de las herramientas Git y GitHub. 
 
 _Seguir haciendo_
-• Aceptar las responsabilidades de las tareas.
-• Seguir manteniendo un entorno eficiente de trabajo.
-• Comunicación asertiva.
+- Aceptar las responsabilidades de las tareas.
+- Seguir manteniendo un entorno eficiente de trabajo.
+- Comunicación asertiva.
 
 _Errores_
-• Delegar la misma tarea a varias personas paralelamente.
-• Centralizar tareas a una sola persona.
-• Tolerancia indiscriminada a la no participación.
+- Delegar la misma tarea a varias personas paralelamente.
+- Centralizar tareas a una sola persona.
+- Tolerancia indiscriminada a la no participación.
