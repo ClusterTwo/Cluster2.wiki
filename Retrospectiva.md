@@ -13,9 +13,11 @@ _Mejoras_
 • Mejorar el uso de las herramientas Git y GitHub. 
 
 _Seguir haciendo_
-• Aceptar las responsabilidades de las tareas
-•
+• Aceptar las responsabilidades de las tareas.
+• Seguir manteniendo un entorno eficiente de trabajo.
+• Comunicación asertiva.
 
 _Errores_
-•
-•
+• Delegar la misma tarea a varias personas paralelamente.
+• Centralizar tareas a una sola persona.
+• Tolerancia indiscriminada a la no participación.
