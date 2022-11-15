@@ -8,4 +8,4 @@ Debilidades
 • Mejorar el uso de las herramientas Git y GitHub.
 • Delegar correctamente las obligaciones a cada integrante del equipo.
 • Asistencia obligatoria a las reuniones de equipo
-- 
+
