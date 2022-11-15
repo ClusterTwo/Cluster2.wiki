@@ -13,6 +13,10 @@ _Mejoras_
 • Creación de la lista priorizada de pendientes. 
 • 
 
+_Seguir haciendo_
+• Aceptar las responsabilidades de las tareas
+•
+
 _Errores_
 •
 •
